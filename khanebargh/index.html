@@ -1,100 +1,51 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="فروشگاه خانه‌برق؛ انتخابی هوشمند برای لوازم برقی خانه">
-  <title>خانه‌برق | فروشگاه لوازم برقی خانگی</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="خانه‌برق؛ فروشگاه آنلاین لوازم خانگی با تنوع محصولات، قیمت شفاف و پشتیبانی مطمئن.">
+  <meta name="theme-color" content="#102b25">
+  <title>خانه‌برق | انتخاب هوشمندانه برای خانه</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="topbar"><div class="container topbar-inner"><span>ارسال رایگان برای سفارش‌های بالای ۵ میلیون تومان</span><span>پشتیبانی: ۰۲۱-۱۲۳۴۵۶۷۸</span></div></div>
-  <header class="header">
-    <div class="container header-inner">
-      <a class="brand" href="#" aria-label="خانه‌برق"><span class="brand-mark">⚡</span><span>خانه<span class="brand-accent">‌برق</span><small>انتخاب هوشمند خانه</small></span></a>
-      <nav class="desktop-nav"><a class="active" href="#home">خانه</a><a href="#categories">دسته‌بندی‌ها</a><a href="#products">محصولات</a><a href="#about">درباره ما</a><a href="#contact">تماس با ما</a></nav>
-      <div class="header-actions"><button class="icon-btn search-toggle" aria-label="جستجو">⌕</button><button class="icon-btn cart-toggle" aria-label="سبد خرید">🛒<b id="cart-count">۰</b></button><button class="menu-toggle" aria-label="باز کردن منو">☰</button></div>
-    </div>
-    <div class="mobile-nav" id="mobile-nav"><a href="#home">خانه</a><a href="#categories">دسته‌بندی‌ها</a><a href="#products">محصولات</a><a href="#about">درباره ما</a><a href="#contact">تماس با ما</a></div>
-  </header>
-
+  <div class="topline"><div class="container topline-inner"><span>ارسال سریع به سراسر ایران</span><span>پشتیبانی: هر روز از ۹ تا ۲۱</span><span>خرید مطمئن، انتخاب هوشمندانه</span></div></div>
+  <header class="header"><div class="container nav-wrap">
+    <a class="brand" href="#home" aria-label="خانه برق"><span class="brand-mark">⚡</span><span>خانه‌برق<small>لوازم خانه، انتخاب هوشمند</small></span></a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="باز کردن منو">☰</button>
+    <nav class="nav" id="mainNav"><a class="active" href="#home">خانه</a><a href="#categories">دسته‌بندی‌ها</a><a href="#products">محصولات</a><a href="#about">درباره ما</a><a href="#contact">تماس با ما</a></nav>
+    <div class="nav-actions"><button class="icon-btn" id="searchFocus" aria-label="جستجو">⌕</button><button class="cart-btn" id="openCart">سبد خرید <span id="cartCount">۰</span></button></div>
+  </div></header>
   <main>
-    <section class="hero" id="home">
-      <div class="container hero-grid">
-        <div class="hero-copy"><span class="eyebrow"><i></i> کیفیتی که هر روز حس می‌کنید</span><h1>خانه‌ای هوشمندتر،<br><em>زندگی راحت‌تر.</em></h1><p>از لوازم ضروری آشپزخانه تا تجهیزات مدرن خانه؛ انتخابی مطمئن با طراحی زیبا، کیفیت عالی و قیمت رقابتی.</p><div class="hero-buttons"><a class="btn btn-primary" href="#products">مشاهده محصولات <span>←</span></a><a class="text-link" href="#categories">دسته‌بندی‌ها <span>↗</span></a></div><div class="hero-stats"><div><strong>۲۵۰۰+</strong><small>مشتری راضی</small></div><div><strong>۳۰۰+</strong><small>محصول متنوع</small></div><div><strong>۲۴/۷</strong><small>پشتیبانی آنلاین</small></div></div></div>
-        <div class="hero-visual"><div class="hero-orbit"></div><img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1100&q=85" alt="آشپزخانه مدرن با لوازم برقی"><div class="floating-card"><span class="floating-icon">✦</span><div><strong>انتخاب ویژه</strong><small>برای خانه‌ای مدرن</small></div><b>٪۲۰</b></div><div class="hero-caption"><span>01 / 04</span><span>تجربه‌ای متفاوت از خرید</span></div></div>
-      </div>
-    </section>
-
-    <section class="benefits"><div class="container benefit-grid"><div class="benefit"><span>🚚</span><div><strong>ارسال سریع</strong><small>به سراسر کشور</small></div></div><div class="benefit"><span>🛡️</span><div><strong>ضمانت اصالت</strong><small>تضمین کیفیت کالا</small></div></div><div class="benefit"><span>↩</span><div><strong>۷ روز ضمانت</strong><small>بازگشت آسان کالا</small></div></div><div class="benefit"><span>☎</span><div><strong>پشتیبانی واقعی</strong><small>همراه شما در خرید</small></div></div></div></section>
-
-    <section class="section container" id="categories"><div class="section-heading"><div><span class="eyebrow">خرید بر اساس نیاز</span><h2>دسته‌بندی محصولات</h2></div><a class="view-all" href="#products">همه محصولات <span>←</span></a></div>
-    
-<div class="category-grid">
-
-  <a class="category-card category-large" href="#products" data-filter="آشپزخانه">
-    <img src="assets/kitchen-appliances.png" alt="لوازم آشپزخانه">
-    <span class="category-overlay">
-      <small>۰۸ محصول منتخب</small>
-      <strong>لوازم آشپزخانه</strong>
-      <b>←</b>
-    </span>
-  </a>
-
-  <a class="category-card" href="#products" data-filter="نظافت">
-    <img src="assets/vacuum-cleaner.png" alt="لوازم نظافت">
-    <span class="category-overlay">
-      <small>۱۲ محصول منتخب</small>
-      <strong>نظافت و شست‌وشو</strong>
-      <b>←</b>
-    </span>
-  </a>
-
-  <a class="category-card" href="#products" data-filter="تهویه">
-    <img src="assets/refrigerator.png" alt="تهویه و سرمایش">
-    <span class="category-overlay">
-      <small>۰۶ محصول منتخب</small>
-      <strong>تهویه و سرمایش</strong>
-      <b>←</b>
-    </span>
-  </a>
-
-  <a class="category-card" href="#products" data-filter="صوتی">
-    <img src="assets/television.png" alt="صوتی و تصویری">
-    <span class="category-overlay">
-      <small>۱۰ محصول منتخب</small>
-      <strong>صوتی و تصویری</strong>
-      <b>←</b>
-    </span>
-  </a>
-
-</div>
-
-    </section>
-
-    <section class="section products-section" id="products"><div class="container"><div class="section-heading"><div><span class="eyebrow">پیشنهادهای خانه‌برق</span><h2>محبوب‌ترین محصولات</h2><p class="section-subtitle">ترکیبی از کارایی، زیبایی و تکنولوژی روز</p></div><a class="view-all" href="#products">مشاهده همه <span>←</span></a></div>
-      <div class="filter-row"><button class="filter-btn selected" data-filter="همه">همه</button><button class="filter-btn" data-filter="آشپزخانه">آشپزخانه</button><button class="filter-btn" data-filter="نظافت">نظافت</button><button class="filter-btn" data-filter="تهویه">تهویه</button><button class="filter-btn" data-filter="صوتی">صوتی و تصویری</button></div>
-      <div class="product-grid" id="product-grid">
-        <article class="product-card" data-category="آشپزخانه"><div class="product-image"><span class="product-tag">پرفروش</span><button class="heart" aria-label="افزودن به علاقه‌مندی‌ها">♡</button><img src="https://images.unsplash.com/photo-1570222094114-d054a817e56b?auto=format&fit=crop&w=700&q=80" alt="مخلوط‌کن برقی"></div><div class="product-info"><small>لوازم آشپزخانه</small><h3>مخلوط‌کن چندکاره مدل Pro</h3><div class="rating">★★★★★ <span>(۲۴ نظر)</span></div><div class="price-row"><strong>۳,۸۵۰,۰۰۰ <small>تومان</small></strong><button class="add-cart" aria-label="افزودن به سبد خرید">+</button></div></div></article>
-        <article class="product-card" data-category="نظافت"><div class="product-image"><span class="product-tag sale">٪۱۵ تخفیف</span><button class="heart" aria-label="افزودن به علاقه‌مندی‌ها">♡</button><img src="https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=700&q=80" alt="جاروبرقی مدرن"></div><div class="product-info"><small>نظافت و شست‌وشو</small><h3>جاروبرقی قدرتمند Clean X</h3><div class="rating">★★★★★ <span>(۱۸ نظر)</span></div><div class="price-row"><strong>۷,۴۵۰,۰۰۰ <small>تومان</small></strong><button class="add-cart" aria-label="افزودن به سبد خرید">+</button></div></div></article>
-        <article class="product-card" data-category="آشپزخانه"><div class="product-image"><span class="product-tag">جدید</span><button class="heart" aria-label="افزودن به علاقه‌مندی‌ها">♡</button><img src="https://images.unsplash.com/photo-1585515320310-259814833e62?auto=format&fit=crop&w=700&q=80" alt="قهوه‌ساز"></div><div class="product-info"><small>لوازم آشپزخانه</small><h3>قهوه‌ساز اتوماتیک Aroma</h3><div class="rating">★★★★☆ <span>(۱۲ نظر)</span></div><div class="price-row"><strong>۵,۲۹۰,۰۰۰ <small>تومان</small></strong><button class="add-cart" aria-label="افزودن به سبد خرید">+</button></div></div></article>
-        <article class="product-card" data-category="صوتی"><div class="product-image"><span class="product-tag">منتخب</span><button class="heart" aria-label="افزودن به علاقه‌مندی‌ها">♡</button><img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=700&q=80" alt="اسپیکر خانگی"></div><div class="product-info"><small>صوتی و تصویری</small><h3>اسپیکر بلوتوثی Sound Max</h3><div class="rating">★★★★★ <span>(۳۱ نظر)</span></div><div class="price-row"><strong>۲,۶۹۰,۰۰۰ <small>تومان</small></strong><button class="add-cart" aria-label="افزودن به سبد خرید">+</button></div></div></article>
-        <article class="product-card" data-category="تهویه"><div class="product-image"><button class="heart" aria-label="افزودن به علاقه‌مندی‌ها">♡</button><img src="https://images.unsplash.com/photo-1631545806609-5e6b3e4c5f3a?auto=format&fit=crop&w=700&q=80" alt="دستگاه تهویه"></div><div class="product-info"><small>تهویه و سرمایش</small><h3>پنکه ایستاده Air Flow</h3><div class="rating">★★★★☆ <span>(۹ نظر)</span></div><div class="price-row"><strong>۴,۱۰۰,۰۰۰ <small>تومان</small></strong><button class="add-cart" aria-label="افزودن به سبد خرید">+</button></div></div></article>
-        <article class="product-card" data-category="آشپزخانه"><div class="product-image"><span class="product-tag sale">٪۱۰ تخفیف</span><button class="heart" aria-label="افزودن به علاقه‌مندی‌ها">♡</button><img src="https://images.unsplash.com/photo-1585237672814-8f85a8118bf0?auto=format&fit=crop&w=700&q=80" alt="توستر برقی"></div><div class="product-info"><small>لوازم آشپزخانه</small><h3>توستر دیجیتال Daily</h3><div class="rating">★★★★★ <span>(۱۵ نظر)</span></div><div class="price-row"><strong>۱,۹۸۰,۰۰۰ <small>تومان</small></strong><button class="add-cart" aria-label="افزودن به سبد خرید">+</button></div></div></article>
-      </div>
+    <section class="hero" id="home"><div class="container hero-grid"><div class="hero-copy"><span class="eyebrow"><i></i> خانه‌ای هوشمندتر، زندگی راحت‌تر</span><h1>انتخاب خوب، از<br><em>خانه‌برق</em> شروع می‌شود.</h1><p>از لوازم ضروری آشپزخانه تا ابزارهای هوشمند خانه؛ محصول موردنظرت را با خیال راحت پیدا کن و با چند کلیک به سبد خریدت اضافه کن.</p><div class="hero-actions"><a class="primary-btn" href="#products">مشاهده محصولات <b>←</b></a><a class="text-btn" href="#categories">دسته‌بندی‌ها</a></div><div class="hero-stats"><div><strong>+۸</strong><span>محصول منتخب</span></div><div><strong>۵</strong><span>دسته کاربردی</span></div><div><strong>۷ روز</strong><span>پشتیبانی هفته</span></div></div></div><div class="hero-art"><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div><div class="hero-product"><img src="assets/refrigerator.svg" alt="یخچال فریزر مدرن"></div><div class="float-note note-top"><span>✦</span><div><b>کیفیت در انتخاب</b><small>محصولات منتخب خانه</small></div></div><div class="float-note note-bottom"><span>✓</span><div><b>خرید آسان</b><small>تجربه‌ای ساده و سریع</small></div></div><div class="hero-label">HOME ELECTRIC · 2026</div></div></div></section>
+    <section class="benefits"><div class="container benefit-grid"><div class="benefit"><span>🚚</span><div><b>ارسال مطمئن</b><small>بسته‌بندی ایمن سفارش</small></div></div><div class="benefit"><span>🛡️</span><div><b>خرید با اطمینان</b><small>اطلاعات شفاف محصولات</small></div></div><div class="benefit"><span>💬</span><div><b>پشتیبانی پاسخ‌گو</b><small>همراه شما در انتخاب</small></div></div><div class="benefit"><span>↺</span><div><b>۷ روز ضمانت بازگشت</b><small>طبق شرایط فروشگاه</small></div></div></div></section>
+    <section class="section container" id="categories"><div class="section-head"><div><span class="eyebrow">دسته‌بندی محصولات</span><h2>برای هر گوشه‌ی خانه</h2><p>دسته موردنظرت را انتخاب کن و سریع‌تر به محصول دلخواهت برس.</p></div><a class="view-link" href="#products">همه محصولات ←</a></div><div class="category-grid">
+      <button class="category-card" data-filter="kitchen"><span class="cat-img"><img src="assets/air-fryer.svg" alt="لوازم آشپزخانه"></span><b>لوازم آشپزخانه</b><small>سرخ‌کن، کتری و قهوه‌ساز</small><i>←</i></button>
+      <button class="category-card" data-filter="cooling"><span class="cat-img"><img src="assets/refrigerator.svg" alt="یخچال و فریزر"></span><b>یخچال و فریزر</b><small>نگهداری تازه و بهینه</small><i>←</i></button>
+      <button class="category-card" data-filter="display"><span class="cat-img"><img src="assets/television.svg" alt="تلویزیون"></span><b>تلویزیون و تصویر</b><small>سرگرمی با کیفیت بالا</small><i>←</i></button>
+      <button class="category-card" data-filter="cleaning"><span class="cat-img"><img src="assets/vacuum.svg" alt="لوازم نظافت"></span><b>لوازم نظافت</b><small>خانه‌ای همیشه مرتب</small><i>←</i></button>
+      <button class="category-card" data-filter="laundry"><span class="cat-img"><img src="assets/washer.svg" alt="ماشین لباسشویی"></span><b>شست‌وشو و لباسشویی</b><small>مراقبت بهتر از لباس‌ها</small><i>←</i></button>
     </div></section>
-
-    <section class="promo container"><div class="promo-copy"><span class="eyebrow">پیشنهاد محدود این هفته</span><h2>جزئیات کوچک،<br>تغییر بزرگ در خانه.</h2><p>با انتخاب ابزارهای کاربردی و خوش‌ساخت، تجربه روزمره‌ات را بهتر کن.</p><a class="btn btn-light" href="#products">خرید محصولات منتخب <span>←</span></a></div><div class="promo-image"><img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1000&q=85" alt="فضای آشپزخانه شیک"></div><div class="promo-shape"></div></section>
-
-    <section class="section container about-section" id="about"><div class="about-image"><img src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?auto=format&fit=crop&w=1000&q=85" alt="طراحی مدرن خانه"><span>خانه‌برق؛ انتخابی برای هر روز</span></div><div class="about-copy"><span class="eyebrow">درباره خانه‌برق</span><h2>خریدی ساده،<br><em>انتخابی مطمئن.</em></h2><p>در خانه‌برق باور داریم لوازم برقی خوب باید زندگی را آسان‌تر کنند. به همین دلیل، مجموعه‌ای از محصولات کاربردی و خوش‌طراحی را کنار هم آورده‌ایم تا با خیال راحت انتخاب کنید.</p><ul><li>✓ انتخاب محصولات باکیفیت و کاربردی</li><li>✓ راهنمایی پیش از خرید</li><li>✓ پشتیبانی پس از ثبت سفارش</li></ul><a class="text-link" href="#contact">بیشتر درباره ما <span>←</span></a></div></section>
-
-    <section class="newsletter"><div class="container newsletter-inner"><div><span class="eyebrow">عضویت در خبرنامه</span><h2>از پیشنهادهای ویژه جا نمون!</h2><p>برای دریافت تخفیف‌ها و محصولات تازه، ایمیلت را وارد کن.</p></div><form id="newsletter-form"><input type="email" placeholder="آدرس ایمیل شما" required><button class="btn btn-primary" type="submit">عضویت <span>←</span></button></form></div></section>
+    <section class="products-section" id="products"><div class="container"><div class="section-head"><div><span class="eyebrow">ویترین خانه‌برق</span><h2>محصولات منتخب</h2><p>مشخصات و قیمت نمونه برای نمایش عملکرد فروشگاه؛ قابل ویرایش برای فروش واقعی.</p></div><div class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="نام محصول را جستجو کن..." aria-label="جستجوی محصول"></div></div>
+      <div class="filter-row" id="filters"><button class="filter-btn selected" data-filter="all">همه محصولات</button><button class="filter-btn" data-filter="kitchen">آشپزخانه</button><button class="filter-btn" data-filter="cooling">یخچال</button><button class="filter-btn" data-filter="display">تلویزیون</button><button class="filter-btn" data-filter="cleaning">نظافت</button><button class="filter-btn" data-filter="laundry">لباسشویی</button></div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-category="cooling" data-name="یخچال فریزر دوقلو آریا" data-price="48900000"><div class="product-image"><span class="product-tag">پرفروش</span><button class="heart" aria-label="افزودن به علاقه‌مندی‌ها">♡</button><img src="assets/refrigerator.svg" alt="یخچال فریزر دوقلو آریا"></div><div class="product-info"><span class="product-category">یخچال و فریزر</span><h3>یخچال فریزر دوقلو آریا</h3><p>ظرفیت بالا، طراحی مینیمال و طبقات قابل تنظیم</p><div class="product-bottom"><strong>۴۸,۹۰۰,۰۰۰ <small>تومان</small></strong><button class="add-cart" aria-label="افزودن یخچال به سبد">+</button></div></div></article>
+        <article class="product-card" data-category="laundry" data-name="ماشین لباسشویی ۸ کیلویی" data-price="26900000"><div class="product-image"><span class="product-tag green-tag">انتخاب اقتصادی</span><button class="heart" aria-label="افزودن به علاقه‌مندی‌ها">♡</button><img src="assets/washer.svg" alt="ماشین لباسشویی ۸ کیلویی"></div><div class="product-info"><span class="product-category">شست‌وشو و لباسشویی</span><h3>ماشین لباسشویی ۸ کیلویی</h3><p>برنامه‌های متنوع شست‌وشو با مصرف بهینه</p><div class="product-bottom"><strong>۲۶,۹۰۰,۰۰۰ <small>تومان</small></strong><button class="add-cart" aria-label="افزودن لباسشویی به سبد">+</button></div></div></article>
+        <article class="product-card" data-category="display" data-name="تلویزیون هوشمند ۵۵ اینچ" data-price="32400000"><div class="product-image"><span class="product-tag">پیشنهاد ویژه</span><button class="heart" aria-label="افزودن به علاقه‌مندی‌ها">♡</button><img src="assets/television.svg" alt="تلویزیون هوشمند ۵۵ اینچ"></div><div class="product-info"><span class="product-category">تلویزیون و تصویر</span><h3>تلویزیون هوشمند ۵۵ اینچ</h3><p>نمایشگر 4K، قاب باریک و سیستم هوشمند</p><div class="product-bottom"><strong>۳۲,۴۰۰,۰۰۰ <small>تومان</small></strong><button class="add-cart" aria-label="افزودن تلویزیون به سبد">+</button></div></div></article>
+        <article class="product-card" data-category="cleaning" data-name="جارو شارژی ایستاده" data-price="11900000"><div class="product-image"><button class="heart" aria-label="افزودن به علاقه‌مندی‌ها">♡</button><img src="assets/vacuum.svg" alt="جارو شارژی ایستاده"></div><div class="product-info"><span class="product-category">لوازم نظافت</span><h3>جارو شارژی ایستاده</h3><p>سبک و خوش‌دست برای نظافت روزمره</p><div class="product-bottom"><strong>۱۱,۹۰۰,۰۰۰ <small>تومان</small></strong><button class="add-cart" aria-label="افزودن جارو به سبد">+</button></div></div></article>
+        <article class="product-card" data-category="kitchen" data-name="سرخ‌کن بدون روغن ۶ لیتری" data-price="7850000"><div class="product-image"><span class="product-tag green-tag">محبوب</span><button class="heart" aria-label="افزودن به علاقه‌مندی‌ها">♡</button><img src="assets/air-fryer.svg" alt="سرخ‌کن بدون روغن"></div><div class="product-info"><span class="product-category">لوازم آشپزخانه</span><h3>سرخ‌کن بدون روغن ۶ لیتری</h3><p>پخت آسان با تنظیم دما و زمان</p><div class="product-bottom"><strong>۷,۸۵۰,۰۰۰ <small>تومان</small></strong><button class="add-cart" aria-label="افزودن سرخ‌کن به سبد">+</button></div></div></article>
+        <article class="product-card" data-category="kitchen" data-name="کتری برقی استیل" data-price="2150000"><div class="product-image"><button class="heart" aria-label="افزودن به علاقه‌مندی‌ها">♡</button><img src="assets/kettle.svg" alt="کتری برقی استیل"></div><div class="product-info"><span class="product-category">لوازم آشپزخانه</span><h3>کتری برقی استیل</h3><p>بدنه استیل، جوش‌آوری سریع و خاموشی خودکار</p><div class="product-bottom"><strong>۲,۱۵۰,۰۰۰ <small>تومان</small></strong><button class="add-cart" aria-label="افزودن کتری به سبد">+</button></div></div></article>
+        <article class="product-card" data-category="kitchen" data-name="مایکروویو چندکاره" data-price="8950000"><div class="product-image"><button class="heart" aria-label="افزودن به علاقه‌مندی‌ها">♡</button><img src="assets/microwave.svg" alt="مایکروویو چندکاره"></div><div class="product-info"><span class="product-category">لوازم آشپزخانه</span><h3>مایکروویو چندکاره</h3><p>گرم‌کردن و پخت آسان با پنل کنترل دیجیتال</p><div class="product-bottom"><strong>۸,۹۵۰,۰۰۰ <small>تومان</small></strong><button class="add-cart" aria-label="افزودن مایکروویو به سبد">+</button></div></div></article>
+        <article class="product-card" data-category="kitchen" data-name="اسپرسوساز خانگی" data-price="6390000"><div class="product-image"><span class="product-tag">تازه‌رسیده</span><button class="heart" aria-label="افزودن به علاقه‌مندی‌ها">♡</button><img src="assets/coffee.svg" alt="اسپرسوساز خانگی"></div><div class="product-info"><span class="product-category">لوازم آشپزخانه</span><h3>اسپرسوساز خانگی</h3><p>تهیه قهوه خوش‌عطر با نازل بخار شیر</p><div class="product-bottom"><strong>۶,۳۹۰,۰۰۰ <small>تومان</small></strong><button class="add-cart" aria-label="افزودن اسپرسوساز به سبد">+</button></div></div></article>
+      </div><p class="empty-state" id="emptyState" hidden>محصولی با این مشخصات پیدا نشد. عبارت دیگری را جستجو کن.</p>
+    </div></section>
+    <section class="promo container"><div class="promo-copy"><span class="eyebrow">خانه‌ای مرتب‌تر</span><h2>جزئیات کوچک،<br>تفاوت‌های بزرگ می‌سازند.</h2><p>با انتخاب لوازم کاربردی و متناسب با نیازت، کارهای روزمره را ساده‌تر کن.</p><a class="light-btn" href="#products">دیدن پیشنهادها ←</a></div><div class="promo-art"><img src="assets/vacuum.svg" alt="جارو شارژی برای نظافت خانه"></div><div class="promo-shape"></div></section>
+    <section class="section container about" id="about"><div class="about-art"><div class="about-icon">⚡</div><span>SMART CHOICE<br>BETTER HOME</span></div><div class="about-copy"><span class="eyebrow">داستان خانه‌برق</span><h2>خرید لوازم خانه،<br>بدون سردرگمی</h2><p>خانه‌برق یک فروشگاه اینترنتی نمونه با تمرکز بر معرفی روشن و ساده لوازم خانگی است. اینجا تلاش می‌کنیم مشخصات مهم هر محصول را کنار تصویر و قیمت آن قرار دهیم تا مقایسه و انتخاب راحت‌تر شود.</p><ul><li>✓ توضیحات قابل فهم و کاربردی</li><li>✓ دسته‌بندی روشن و جست‌وجوی سریع</li><li>✓ تجربه خرید ساده در موبایل و دسکتاپ</li></ul></div></section>
+    <section class="newsletter"><div class="container newsletter-inner"><div><span class="eyebrow">باخبر بمان</span><h2>پیشنهادهای تازه را از دست نده</h2><p>ایمیلت را وارد کن تا پیام عضویت آزمایشی را ببینی.</p></div><form id="newsletterForm"><input type="email" placeholder="ایمیل شما" aria-label="ایمیل شما" required><button type="submit">عضویت در خبرنامه</button></form></div></section>
   </main>
-  <footer id="contact"><div class="container footer-grid"><div class="footer-brand"><a class="brand" href="#"><span class="brand-mark">⚡</span><span>خانه<span class="brand-accent">‌برق</span><small>انتخاب هوشمند خانه</small></span></a><p>همراه شما برای انتخاب هوشمندانه لوازم برقی خانه.</p></div><div><h4>دسترسی سریع</h4><a href="#home">صفحه اصلی</a><a href="#products">فروشگاه</a><a href="#about">درباره ما</a></div><div><h4>راهنمای مشتریان</h4><a href="#contact">روش‌های ارسال</a><a href="#contact">رویه بازگشت کالا</a><a href="#contact">پرسش‌های متداول</a></div><div><h4>ارتباط با ما</h4><p>تهران، خیابان نمونه، پلاک ۱۲</p><p>۰۲۱-۱۲۳۴۵۶۷۸</p><p>hello@khanebargh.example</p><div class="socials"><a href="#">اینستاگرام</a><a href="#">تلگرام</a></div></div></div><div class="container copyright"><span>© ۱۴۰۵ خانه‌برق — تمامی حقوق محفوظ است.</span><span>طراحی شده با ♥ برای یک خانه بهتر</span></div></footer>
+  <footer class="footer" id="contact"><div class="container footer-grid"><div><a class="brand footer-brand" href="#home"><span class="brand-mark">⚡</span><span>خانه‌برق<small>لوازم خانه، انتخاب هوشمند</small></span></a><p>فروشگاه نمونه لوازم خانگی؛ انتخاب آسان‌تر برای خانه‌ای بهتر.</p></div><div><h3>دسترسی سریع</h3><a href="#categories">دسته‌بندی‌ها</a><a href="#products">محصولات</a><a href="#about">درباره ما</a></div><div><h3>راهنمای خرید</h3><a href="#products">روش انتخاب محصول</a><a href="#contact">پشتیبانی</a><a href="#contact">سوالات متداول</a></div><div><h3>ارتباط با ما</h3><p>تلفن: ۰۲۱-۱۲۳۴۵۶۷۸</p><p>ایمیل: hello@khanebargh.example</p><p>ساعت پاسخ‌گویی: ۹ تا ۲۱</p></div></div><div class="container copyright"><span>© ۱۴۰۵ خانه‌برق — تمامی حقوق محفوظ است.</span><span>طراحی شده برای نمونه‌کار نبض کد</span></div></footer>
+  <div class="overlay" id="overlay"></div><aside class="cart-drawer" id="cartDrawer" aria-label="سبد خرید"><div class="drawer-head"><h2>سبد خرید شما</h2><button id="closeCart" aria-label="بستن">×</button></div><div id="cartItems" class="cart-items"><p class="cart-empty">سبد خریدت هنوز خالیه.</p></div><div class="cart-total"><span>جمع کل</span><strong id="cartTotal">۰ تومان</strong></div><button class="checkout-btn" id="checkoutBtn">ثبت سفارش آزمایشی</button><small class="demo-note">این نسخه نمایشی است و پرداخت واقعی انجام نمی‌دهد.</small></aside>
   <div class="toast" id="toast" role="status"></div>
   <script src="script.js"></script>
-</body>
-</html>
+</body></html>

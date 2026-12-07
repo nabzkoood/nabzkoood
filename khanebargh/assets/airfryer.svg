@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="سرخ‌کن بدون روغن">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8fcf9"/><stop offset="1" stop-color="#e2f1e8"/></linearGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f9fbfa"/><stop offset=".45" stop-color="#cbd7d1"/><stop offset="1" stop-color="#879890"/></linearGradient>
+ <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#49a9a0"/><stop offset=".5" stop-color="#185d52"/><stop offset="1" stop-color="#d5e9a1"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d7f1e8"/><stop offset=".5" stop-color="#5e9e8c"/><stop offset="1" stop-color="#183f38"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="9" stdDeviation="7" flood-color="#345b4c" flood-opacity=".18"/></filter>
+</defs>
+<rect x="8" y="8" width="284" height="284" rx="35" fill="url(#bg)"/>
+<circle cx="244" cy="54" r="24" fill="#d9f36a" opacity=".55"/><circle cx="55" cy="246" r="30" fill="#0b6a53" opacity=".07"/>
+<ellipse cx="151" cy="267" rx="92" ry="12" fill="#8ca99b" opacity=".22"/>
+<g filter="url(#shadow)"><rect x="82" y="40" width="150" height="220" rx="27" fill="url(#metal)" stroke="#aebbb6" stroke-width="4"/><rect x="103" y="58" width="108" height="54" rx="14" fill="#183c35"/><circle cx="157" cy="85" r="17" fill="#d9f36a"/><rect x="102" y="132" width="110" height="100" rx="16" fill="#dce6e1" stroke="#8d9e96" stroke-width="4"/><path d="M112 150h90M112 214h90" stroke="#9baaa4" stroke-width="4"/><path d="M125 172q30-28 62 0" stroke="#fff" stroke-width="5" fill="none"/></g>
+<path d="M35 275h230" stroke="#0b6a53" stroke-width="2" opacity=".13"/>
+</svg>
