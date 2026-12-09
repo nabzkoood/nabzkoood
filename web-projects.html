@@ -23,9 +23,15 @@
             margin-top: 12px;
         }
 
-        .web-project-card {
-            max-width: 650px;
+        .web-project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            max-width: 1000px;
             margin: 0 auto;
+        }
+
+        .web-project-card {
             padding: 30px;
             background: var(--card);
             border: 1px solid rgba(56, 189, 248, 0.25);
@@ -52,6 +58,7 @@
         .web-project-card p {
             color: var(--gray);
             margin-bottom: 22px;
+            line-height: 2;
         }
 
         .web-project-actions {
@@ -91,27 +98,54 @@
                 </p>
             </div>
 
-            <div class="web-project-card">
-                <div class="web-project-icon">💄</div>
+            <div class="web-project-grid">
 
-                <h3>وب‌سایت سالن زیبایی تبسم</h3>
+                <!-- پروژه اول: تبسم -->
+                <div class="web-project-card">
+                    <div class="web-project-icon">💄</div>
 
-                <p>
-                    یک پروژه طراحی وب برای سالن زیبایی،
-                    با تمرکز بر ظاهر زیبا و تجربه کاربری.
-                </p>
+                    <h3>وب‌سایت سالن زیبایی تبسم</h3>
 
-                <div class="web-project-actions">
-                    <a
-                        class="project-btn"
-                      href="https://nabzkoood.github.io/Tabssom/"
-                        target="_blank"
-                        rel="noopener noreferrer">
-                        مشاهده سایت ↗
-                    </a>
+                    <p>
+                        یک پروژه طراحی وب برای سالن زیبایی،
+                        با تمرکز بر ظاهر زیبا و تجربه کاربری.
+                    </p>
+
+                    <div class="web-project-actions">
+                        <a
+                            class="project-btn"
+                            href="https://nabzkoood.github.io/Tabssom/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            مشاهده سایت ↗
+                        </a>
+                    </div>
                 </div>
-            </div>
 
+                <!-- پروژه دوم: خانه برق -->
+                <div class="web-project-card">
+                    <div class="web-project-icon">🏠</div>
+
+                    <h3>فروشگاه اینترنتی خانه برق</h3>
+
+                    <p>
+                        طراحی فروشگاه اینترنتی لوازم خانگی با
+                        دسته‌بندی محصولات، جستجو، فیلتر محصولات،
+                        سبد خرید و طراحی واکنش‌گرا برای موبایل و کامپیوتر.
+                    </p>
+
+                    <div class="web-project-actions">
+                        <a
+                            class="project-btn"
+                            href="https://nabzkoood.github.io/nabzkoood/khanebargh/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            مشاهده سایت ↗
+                        </a>
+                    </div>
+                </div>
+
+            </div>
         </div>
     </main>
 
